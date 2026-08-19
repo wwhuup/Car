@@ -1,0 +1,21 @@
+# Keil / ARMCC 编译生成文件
+Objects/
+Listings/
+
+# Keil 调试配置
+DebugConfig/
+
+# 编译生成文件
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.o
+*.d
+
+# 临时文件
+*.bak
+*.tmp
+*.log
